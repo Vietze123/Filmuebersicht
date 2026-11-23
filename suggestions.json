@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T13:39:42+00:00",
+  "generated_at": "2026-11-23T15:58:34+00:00",
   "source": "TMDB",
   "count": 20,
   "movies": [
@@ -43,6 +43,19 @@
       "tmdb_id": 240
     },
     {
+      "id": "tmdb-687163",
+      "title": "Der Astronaut – Project Hail Mary",
+      "year": 2026,
+      "genres": [
+        "Sci-Fi",
+        "Abenteuer"
+      ],
+      "rating": 8.6,
+      "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
+      "kind": "Geheimtipp",
+      "tmdb_id": 687163
+    },
+    {
       "id": "tmdb-424",
       "title": "Schindlers Liste",
       "year": 1993,
@@ -55,6 +68,21 @@
       "description": "Von einer wahren Begebenheit inspiriert, erzählt Schindlers Liste die Geschichte des Industriellen Oskar Schindler, der während des Zweiten Weltkriegs versucht, sich in Krakau eine Existenz aufzubauen. Aus finanziellen Gründen beschäftigt er nur Juden und leiht sich Geld von ihnen um eine Emaillefabrik zu gründen, die ihm letztlich großen Reichtum beschert. Als die Brutalität des Holocaust Krakau erreicht, riskiert er nicht nur sein Vermögen, sondern auch sein Leben um seine Arbeiter vor der Deportation zu bewahren.",
       "kind": "Geheimtipp",
       "tmdb_id": 424
+    },
+    {
+      "id": "tmdb-1560520",
+      "title": "Batman: Knightfall Part 1: Knightfall",
+      "year": 2026,
+      "genres": [
+        "Animation",
+        "Action",
+        "Abenteuer",
+        "Drama"
+      ],
+      "rating": 9.1,
+      "description": "Der übernatürlich starke und hochintelligente Superschurke Bane will dafür sorgen, dass Batman in Gotham City nie wieder für Recht und Ordnung sorgen kann. Um den Dunklen Ritter zu schwächen, befreit er dessen gefährlichste Gegner wie Joker, Scarecrow, Mad Hatter und Poison Ivy aus dem Hochsicherheitsgefängnis Arkham Asylum. Bei seinen Bemühungen, die wahnsinnigen Kriminellen wiedereinzufangen, stößt Batman an seine physischen und psychischen Grenzen – exakt so, wie von Bane beabsichtigt, der zwischenzeitlich Batmans wahre Identität als Millionär Bruce Wayne enttarnt hat und weiß, wo er seinen Gegner finden kann.",
+      "kind": "Geheimtipp",
+      "tmdb_id": 1560520
     },
     {
       "id": "tmdb-980431",
@@ -85,35 +113,6 @@
       "tmdb_id": 936075
     },
     {
-      "id": "tmdb-1560520",
-      "title": "Batman: Knightfall Part 1: Knightfall",
-      "year": 2026,
-      "genres": [
-        "Animation",
-        "Action",
-        "Abenteuer",
-        "Drama"
-      ],
-      "rating": 9.1,
-      "description": "Der übernatürlich starke und hochintelligente Superschurke Bane will dafür sorgen, dass Batman in Gotham City nie wieder für Recht und Ordnung sorgen kann. Um den Dunklen Ritter zu schwächen, befreit er dessen gefährlichste Gegner wie Joker, Scarecrow, Mad Hatter und Poison Ivy aus dem Hochsicherheitsgefängnis Arkham Asylum. Bei seinen Bemühungen, die wahnsinnigen Kriminellen wiedereinzufangen, stößt Batman an seine physischen und psychischen Grenzen – exakt so, wie von Bane beabsichtigt, der zwischenzeitlich Batmans wahre Identität als Millionär Bruce Wayne enttarnt hat und weiß, wo er seinen Gegner finden kann.",
-      "kind": "Geheimtipp",
-      "tmdb_id": 1560520
-    },
-    {
-      "id": "tmdb-129",
-      "title": "Chihiros Reise ins Zauberland",
-      "year": 2001,
-      "genres": [
-        "Animation",
-        "Familie",
-        "Fantasy"
-      ],
-      "rating": 8.5,
-      "description": "Als die kleine Chihiro mit ihren Eltern während eines Ausflugs einen dunklen Tunnel durchquert, ahnt sie noch nicht, was sie auf der anderen Seite erwarten wird. Denn dort liegt eine für Menschen normalerweise unsichtbare Stadt der Geister. Zu allem Übel muss Chihiro dann auch noch feststellen, dass sich ihre Eltern in Schweine verwandelt haben und sie selbst plötzlich unsichtbar zu werden scheint...",
-      "kind": "Geheimtipp",
-      "tmdb_id": 129
-    },
-    {
       "id": "tmdb-155",
       "title": "The Dark Knight",
       "year": 2008,
@@ -126,6 +125,21 @@
       "description": "Gemeinsam mit Bezirksstaatsanwalt Harvey Dent und Lieutenant James Gordon versucht der im Fledermauskostüm agierende Milliardär Bruce Wayne dem Verbrechen in Gotham City Einhalt zu gebieten. Wie aus dem Nichts taucht plötzlich ein psychotischer Superverbrecher auf - der Joker. In seiner wahnhaften Vision möchte er die Stadt in Chaos und Anarchie stürzen und Batman scheint der einzige, der ihn stoppen kann. Bis es zum endgültigen Show-Down kommt, wird aber viel Blut fließen und auch Menschen die Bruce Wayne nahe stehen, könnten Opfer werden.",
       "kind": "Geheimtipp",
       "tmdb_id": 155
+    },
+    {
+      "id": "tmdb-129",
+      "title": "Chihiros Reise ins Zauberland",
+      "year": 2001,
+      "genres": [
+        "Animation",
+        "Familie",
+        "Fantasy",
+        "Abenteuer"
+      ],
+      "rating": 8.5,
+      "description": "Als die kleine Chihiro mit ihren Eltern während eines Ausflugs einen dunklen Tunnel durchquert, ahnt sie noch nicht, was sie auf der anderen Seite erwarten wird. Denn dort liegt eine für Menschen normalerweise unsichtbare Stadt der Geister. Zu allem Übel muss Chihiro dann auch noch feststellen, dass sich ihre Eltern in Schweine verwandelt haben und sie selbst plötzlich unsichtbar zu werden scheint...",
+      "kind": "Geheimtipp",
+      "tmdb_id": 129
     },
     {
       "id": "tmdb-1007757",
@@ -157,45 +171,18 @@
       "tmdb_id": 122
     },
     {
-      "id": "tmdb-497",
-      "title": "The Green Mile",
-      "year": 1999,
+      "id": "tmdb-1726",
+      "title": "Iron Man",
+      "year": 2008,
       "genres": [
-        "Fantasy",
-        "Drama",
-        "Krimi"
-      ],
-      "rating": 8.5,
-      "description": "Paul Edgecomb und seine Kollegen sind Wärter im Todestrakt eines Gefängnisses in den 30ern. Paul versieht seinen Job zwar immer noch mit der größtmöglichen Menschlichkeit, doch er wird zunehmend zynischer, da er ständig Menschen sterben sieht. Außerdem ist er krank. Da kommt ein neuer Delinquent in den Trakt: John Coffey, ein farbiger Riese von friedlichster Bauart, der im Dunkeln Angst hat. Wie sich herausstellt, hat Coffey heilende Fähigkeiten, die auch Paul kennenlernt. Zunehmend gerät er in Zweifel, ob dieser Gigant sterben soll, vor allem da er die Morde, wegen der er verurteilt ist, nicht begangen zu haben scheint. Doch der Stuhl wartet und Coffeys Gabe droht für immer zu verschwinden ...",
-      "kind": "Geheimtipp",
-      "tmdb_id": 497
-    },
-    {
-      "id": "tmdb-1263337",
-      "title": "Eiserne Wildnis – Heart of the Beast",
-      "year": 2026,
-      "genres": [
-        "Abenteuer",
-        "Thriller"
-      ],
-      "rating": 7.6,
-      "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
-      "kind": "Blockbuster / Trend",
-      "tmdb_id": 1263337
-    },
-    {
-      "id": "tmdb-1423191",
-      "title": "Resident Evil",
-      "year": 2026,
-      "genres": [
-        "Horror",
+        "Action",
         "Sci-Fi",
         "Abenteuer"
       ],
-      "rating": 7.5,
-      "description": "Für Kurierfahrer Bryan beginnt der Tag mit einem Routineauftrag: Er soll ein biomedizinisches Paket an seinen Bestimmungsort bringen. Doch schon kurz nach der Übernahme der Lieferung gerät der Einsatz außer Kontrolle. Aus der vermeintlich gewöhnlichen Fahrt entwickelt sich innerhalb weniger Stunden ein Albtraum, aus dem es kein Entkommen zu geben scheint. Mit jeder Station nehmen die Ereignisse eine bedrohlichere Wendung, während Bryan immer tiefer in eine Situation hineingezogen wird, deren Ausmaß er zunächst nicht begreift. Die geheimnisvolle Fracht löst eine Kette unvorhersehbarer Geschehnisse aus und macht die Nacht zu einem erbitterten Kampf ums Überleben. Je weiter der Transport voranschreitet, desto mehr verschwimmen die Grenzen zwischen Realität und Horror.",
+      "rating": 7.7,
+      "description": "Der Großindustrielle und Erfinder Tony Stark weiß zu leben: Als Milliardär liegen ihm die Frauen zu Füßen, er feiert Partys im Privatjet und verspielt Riesensummen im Casino, während seine Rüstungsfirma unter Obadiah Stane Rekordumsätze erzielt. Bei einem Waffentestlauf in Afghanistan wird er jedoch Opfer eines Bombenanschlags. Stark überlebt schwer verletzt und wird von einer Gruppe Aufständischer unter Führung des Warlords Raza dazu gezwungen, eine Superwaffe zu entwickeln. Es gelingt ihm jedoch, heimlich eine eiserne Schutzrüstung zu bauen, die ihn dank neuster Technologie zu Superkräften befähigt. Nach einer spektakulären Flucht zurück in die USA muss sich der Iron Man allerdings einem ersten übermächtigen Gegner stellen.",
       "kind": "Blockbuster / Trend",
-      "tmdb_id": 1423191
+      "tmdb_id": 1726
     },
     {
       "id": "tmdb-1368337",
@@ -212,17 +199,29 @@
       "tmdb_id": 1368337
     },
     {
-      "id": "tmdb-687163",
-      "title": "Der Astronaut – Project Hail Mary",
+      "id": "tmdb-1263337",
+      "title": "Eiserne Wildnis – Heart of the Beast",
       "year": 2026,
       "genres": [
-        "Sci-Fi",
-        "Abenteuer"
+        "Abenteuer",
+        "Thriller"
       ],
-      "rating": 8.6,
-      "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
+      "rating": 7.8,
+      "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
       "kind": "Blockbuster / Trend",
-      "tmdb_id": 687163
+      "tmdb_id": 1263337
+    },
+    {
+      "id": "tmdb-1400837",
+      "title": "Other Mommy",
+      "year": 2026,
+      "genres": [
+        "Horror"
+      ],
+      "rating": 6.5,
+      "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
+      "kind": "Blockbuster / Trend",
+      "tmdb_id": 1400837
     },
     {
       "id": "tmdb-969681",
@@ -239,6 +238,20 @@
       "tmdb_id": 969681
     },
     {
+      "id": "tmdb-1423191",
+      "title": "Resident Evil",
+      "year": 2026,
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Abenteuer"
+      ],
+      "rating": 7.5,
+      "description": "Für Kurierfahrer Bryan beginnt der Tag mit einem Routineauftrag: Er soll ein biomedizinisches Paket an seinen Bestimmungsort bringen. Doch schon kurz nach der Übernahme der Lieferung gerät der Einsatz außer Kontrolle. Aus der vermeintlich gewöhnlichen Fahrt entwickelt sich innerhalb weniger Stunden ein Albtraum, aus dem es kein Entkommen zu geben scheint. Mit jeder Station nehmen die Ereignisse eine bedrohlichere Wendung, während Bryan immer tiefer in eine Situation hineingezogen wird, deren Ausmaß er zunächst nicht begreift. Die geheimnisvolle Fracht löst eine Kette unvorhersehbarer Geschehnisse aus und macht die Nacht zu einem erbitterten Kampf ums Überleben. Je weiter der Transport voranschreitet, desto mehr verschwimmen die Grenzen zwischen Realität und Horror.",
+      "kind": "Blockbuster / Trend",
+      "tmdb_id": 1423191
+    },
+    {
       "id": "tmdb-1058424",
       "title": "Hope",
       "year": 2026,
@@ -247,7 +260,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 6.8,
+      "rating": 6.9,
       "description": "Nachdem sämtliche Verstärkungskräfte abgezogen wurden, um Waldbrände einzudämmen, und die Kommunikation vollständig zusammengebrochen ist, kämpfen der Leiter des Polizeipostens von Hope, Bum-seok, und die Polizistin Sung-ae darum, ein Dorf voller älterer Menschen zu schützen. Währenddessen brechen Sung-ki und weitere Menschen aus dem Dorf in die umliegenden Berge auf, um eine mysteriöse Bestie aufzuspüren – doch schon bald werden sie selbst zur Beute. Was aus Unwissenheit beginnt, setzt eine Katastrophe in Gang, die sich durch menschliche Konflikte zu einer Tragödie kosmischen Ausmaßes entwickelt.",
       "kind": "Blockbuster / Trend",
       "tmdb_id": 1058424
@@ -263,19 +276,6 @@
       "description": "Während eines gefährlichen Aufstiegs am thailändischen Mount Kwan sitzen zwei Kletterer in schwindelerregender Höhe fest; dort machen die enorme Tiefe, die völlige Ausgesetztheit und die schier aussichtslosen Umstände jeden Augenblick zu einem Kampf ums Überleben.",
       "kind": "Blockbuster / Trend",
       "tmdb_id": 1101412
-    },
-    {
-      "id": "tmdb-1283515",
-      "title": "Verity – Dunkle Geheimnisse",
-      "year": 2026,
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "rating": 7.0,
-      "description": "Die erfolglose Schriftstellerin Lowen Ashleigh zieht auf das abgelegene Anwesen der Crawfords, um dort als Ghostwriterin für Verity Crawford zu arbeiten. Nachdem Lowen auf scheinbar erschreckende autobiografische Aufzeichnungen von Verity stößt, ringt sie mit den verstörenden und verstörenden Geständnissen über Veritys Ehemann Jeremy und findet es schwer, Fiktion von Realität, Manipulation von Anziehung und Gelegenheit von Besessenheit zu unterscheiden.",
-      "kind": "Blockbuster / Trend",
-      "tmdb_id": 1283515
     }
   ]
 }
