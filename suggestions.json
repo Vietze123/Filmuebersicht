@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T15:58:34+00:00",
+  "generated_at": "2026-11-30T16:55:34+00:00",
   "source": "TMDB",
   "count": 20,
   "movies": [
@@ -30,19 +30,6 @@
       "tmdb_id": 238
     },
     {
-      "id": "tmdb-240",
-      "title": "Der Pate - Teil II",
-      "year": 1974,
-      "genres": [
-        "Drama",
-        "Krimi"
-      ],
-      "rating": 8.6,
-      "description": "Michael Corleone ist jetzt der Pate seiner Familie und führt diese Aufgabe mit der nötigen Gnadenlosigkeit aus. Als er in Las Vegas und auf Kuba expandieren will, weil ihm die alten Geschäftsideen nichts mehr einbringen, treten Schwierigkeiten auf. Um diese zu klären, veranlaßt Michael eine große Säuberungsaktion, die auch vor den Familienmitgliedern nicht halt macht.",
-      "kind": "Geheimtipp",
-      "tmdb_id": 240
-    },
-    {
       "id": "tmdb-687163",
       "title": "Der Astronaut – Project Hail Mary",
       "year": 2026,
@@ -54,35 +41,6 @@
       "description": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
       "kind": "Geheimtipp",
       "tmdb_id": 687163
-    },
-    {
-      "id": "tmdb-424",
-      "title": "Schindlers Liste",
-      "year": 1993,
-      "genres": [
-        "Drama",
-        "Historie",
-        "Krieg"
-      ],
-      "rating": 8.6,
-      "description": "Von einer wahren Begebenheit inspiriert, erzählt Schindlers Liste die Geschichte des Industriellen Oskar Schindler, der während des Zweiten Weltkriegs versucht, sich in Krakau eine Existenz aufzubauen. Aus finanziellen Gründen beschäftigt er nur Juden und leiht sich Geld von ihnen um eine Emaillefabrik zu gründen, die ihm letztlich großen Reichtum beschert. Als die Brutalität des Holocaust Krakau erreicht, riskiert er nicht nur sein Vermögen, sondern auch sein Leben um seine Arbeiter vor der Deportation zu bewahren.",
-      "kind": "Geheimtipp",
-      "tmdb_id": 424
-    },
-    {
-      "id": "tmdb-1560520",
-      "title": "Batman: Knightfall Part 1: Knightfall",
-      "year": 2026,
-      "genres": [
-        "Animation",
-        "Action",
-        "Abenteuer",
-        "Drama"
-      ],
-      "rating": 9.1,
-      "description": "Der übernatürlich starke und hochintelligente Superschurke Bane will dafür sorgen, dass Batman in Gotham City nie wieder für Recht und Ordnung sorgen kann. Um den Dunklen Ritter zu schwächen, befreit er dessen gefährlichste Gegner wie Joker, Scarecrow, Mad Hatter und Poison Ivy aus dem Hochsicherheitsgefängnis Arkham Asylum. Bei seinen Bemühungen, die wahnsinnigen Kriminellen wiedereinzufangen, stößt Batman an seine physischen und psychischen Grenzen – exakt so, wie von Bane beabsichtigt, der zwischenzeitlich Batmans wahre Identität als Millionär Bruce Wayne enttarnt hat und weiß, wo er seinen Gegner finden kann.",
-      "kind": "Geheimtipp",
-      "tmdb_id": 1560520
     },
     {
       "id": "tmdb-980431",
@@ -98,6 +56,19 @@
       "description": "Der Avatar Aang, der letzte Luftbändiger der Welt, erfährt von einer uralten Kraft, die seine Kultur vor dem Aussterben bewahren könnte. Gemeinsam mit seinen Freunden begibt er sich auf eine weltweite Suche, um diese Kraft zu finden, bevor sie in die falschen Hände gerät und den mühsam erkämpften Frieden gefährdet.",
       "kind": "Geheimtipp",
       "tmdb_id": 980431
+    },
+    {
+      "id": "tmdb-240",
+      "title": "Der Pate - Teil II",
+      "year": 1974,
+      "genres": [
+        "Drama",
+        "Krimi"
+      ],
+      "rating": 8.6,
+      "description": "Michael Corleone ist jetzt der Pate seiner Familie und führt diese Aufgabe mit der nötigen Gnadenlosigkeit aus. Als er in Las Vegas und auf Kuba expandieren will, weil ihm die alten Geschäftsideen nichts mehr einbringen, treten Schwierigkeiten auf. Um diese zu klären, veranlaßt Michael eine große Säuberungsaktion, die auch vor den Familienmitgliedern nicht halt macht.",
+      "kind": "Geheimtipp",
+      "tmdb_id": 240
     },
     {
       "id": "tmdb-936075",
@@ -142,6 +113,34 @@
       "tmdb_id": 129
     },
     {
+      "id": "tmdb-122",
+      "title": "Der Herr der Ringe - Die Rückkehr des Königs",
+      "year": 2003,
+      "genres": [
+        "Abenteuer",
+        "Fantasy",
+        "Action"
+      ],
+      "rating": 8.5,
+      "description": "Saurons Heer will Minas Tirith angreifen, die in Felsen errichtete Hauptstadt von Gondor. Angesichts der Bedrohlichkeit des feindlichen Heeres wiegt es umso schwerer, dass Gondors König fehlt und nur der schwächliche Truchsess Denethor über das einst mächtige Königreich wacht. Wird Aragorn die Kraft aufbringen, jene Aufgabe zu übernehmen, für die sein Schicksal ihn bestimmt hat? Während Gandalf verzweifelt versucht, die mutlosen Kämpfer von Gondor zu motivieren, sammelt Théoden die Krieger von Rohan, um am Kampf teilzunehmen. Aber obwohl sie tapfer und leidenschaftlich Widerstand leisten, haben die Streitkräfte der Menschen dem überwältigenden Ansturm der feindlichen Legionen gegen das Königreich kaum etwas entgegenzusetzen. Jeder Sieg fordert große Opfer. Trotz der starken Verluste stellen sich die Gefährten der größten Schlacht ihres Lebens - vereint durch ein einziges Ziel: Sauron muss so lange abgelenkt werden, bis Frodo den Ring vernichtet hat...",
+      "kind": "Geheimtipp",
+      "tmdb_id": 122
+    },
+    {
+      "id": "tmdb-497",
+      "title": "The Green Mile",
+      "year": 1999,
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Krimi"
+      ],
+      "rating": 8.5,
+      "description": "Paul Edgecomb und seine Kollegen sind Wärter im Todestrakt eines Gefängnisses in den 30ern. Paul versieht seinen Job zwar immer noch mit der größtmöglichen Menschlichkeit, doch er wird zunehmend zynischer, da er ständig Menschen sterben sieht. Außerdem ist er krank. Da kommt ein neuer Delinquent in den Trakt: John Coffey, ein farbiger Riese von friedlichster Bauart, der im Dunkeln Angst hat. Wie sich herausstellt, hat Coffey heilende Fähigkeiten, die auch Paul kennenlernt. Zunehmend gerät er in Zweifel, ob dieser Gigant sterben soll, vor allem da er die Morde, wegen der er verurteilt ist, nicht begangen zu haben scheint. Doch der Stuhl wartet und Coffeys Gabe droht für immer zu verschwinden ...",
+      "kind": "Geheimtipp",
+      "tmdb_id": 497
+    },
+    {
       "id": "tmdb-1007757",
       "title": "Swapped – Getauscht",
       "year": 2026,
@@ -157,18 +156,18 @@
       "tmdb_id": 1007757
     },
     {
-      "id": "tmdb-122",
-      "title": "Der Herr der Ringe - Die Rückkehr des Königs",
-      "year": 2003,
+      "id": "tmdb-372058",
+      "title": "Your Name. - Gestern, heute und für immer",
+      "year": 2016,
       "genres": [
-        "Abenteuer",
-        "Fantasy",
-        "Action"
+        "Animation",
+        "Romantik",
+        "Drama"
       ],
       "rating": 8.5,
-      "description": "Saurons Heer will Minas Tirith angreifen, die in Felsen errichtete Hauptstadt von Gondor. Angesichts der Bedrohlichkeit des feindlichen Heeres wiegt es umso schwerer, dass Gondors König fehlt und nur der schwächliche Truchsess Denethor über das einst mächtige Königreich wacht. Wird Aragorn die Kraft aufbringen, jene Aufgabe zu übernehmen, für die sein Schicksal ihn bestimmt hat? Während Gandalf verzweifelt versucht, die mutlosen Kämpfer von Gondor zu motivieren, sammelt Théoden die Krieger von Rohan, um am Kampf teilzunehmen. Aber obwohl sie tapfer und leidenschaftlich Widerstand leisten, haben die Streitkräfte der Menschen dem überwältigenden Ansturm der feindlichen Legionen gegen das Königreich kaum etwas entgegenzusetzen. Jeder Sieg fordert große Opfer. Trotz der starken Verluste stellen sich die Gefährten der größten Schlacht ihres Lebens - vereint durch ein einziges Ziel: Sauron muss so lange abgelenkt werden, bis Frodo den Ring vernichtet hat...",
+      "description": "Mitsuha lebt gemeinsam mit ihrer kleinen Schwester Yotsuha bei ihrer Großmutter in einer ländlichen Kleinstadt Japans. Insgeheim beklagt sie ihr abgeschiedenes Dasein in der Provinz und wünscht sich ein aufregendes Leben in der Großstadt. Taki würde sich freuen, so beschaulich aufzuwachsen, denn er wohnt in der Millionen-Metropole Tokio, verbringt viel Zeit mit seinen Freunden und jobbt neben der Schule in einem italienischen Restaurant. Eines Tages scheint Mitsuha einen Traum zu haben, in dem sie sich als Junge in Tokio wiederfindet. Parallel macht Taki eine ähnliche Erfahrung: Er findet sich als Mädchen in einer Kleinstadt in den Bergen wieder, wo er noch nie zuvor war. Doch wie kommt es zu dieser schicksalhaften Verstrickung und welches Geheimnis verbirgt sich wirklich hinter den Träumen der beiden Teenager?",
       "kind": "Geheimtipp",
-      "tmdb_id": 122
+      "tmdb_id": 372058
     },
     {
       "id": "tmdb-1726",
@@ -199,31 +198,6 @@
       "tmdb_id": 1368337
     },
     {
-      "id": "tmdb-1263337",
-      "title": "Eiserne Wildnis – Heart of the Beast",
-      "year": 2026,
-      "genres": [
-        "Abenteuer",
-        "Thriller"
-      ],
-      "rating": 7.8,
-      "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
-      "kind": "Blockbuster / Trend",
-      "tmdb_id": 1263337
-    },
-    {
-      "id": "tmdb-1400837",
-      "title": "Other Mommy",
-      "year": 2026,
-      "genres": [
-        "Horror"
-      ],
-      "rating": 6.5,
-      "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
-      "kind": "Blockbuster / Trend",
-      "tmdb_id": 1400837
-    },
-    {
       "id": "tmdb-969681",
       "title": "Spider-Man: Brand New Day",
       "year": 2026,
@@ -236,6 +210,19 @@
       "description": "Vier Jahre sind seit den Ereignissen von „No Way Home“ vergangen. Peter ist nun erwachsen und lebt für sich allein, nachdem er sich freiwillig aus dem Leben und den Erinnerungen derer, die er liebt, ausgelöscht hat. Er bekämpft Verbrechen in einem New York, das ihn und seinen Namen nicht mehr kennt, und widmet sich ganz dem Schutz seiner Stadt: Spider-Man in Vollzeit. Doch mit den steigenden Anforderungen löst der Druck eine überraschende körperliche Veränderung aus, die seine Existenz bedroht – gerade als eine seltsame neue Art von Verbrechen eine der mächtigsten Bedrohungen hervorbringt, denen er je gegenüberstand.",
       "kind": "Blockbuster / Trend",
       "tmdb_id": 969681
+    },
+    {
+      "id": "tmdb-1263337",
+      "title": "Eiserne Wildnis – Heart of the Beast",
+      "year": 2026,
+      "genres": [
+        "Abenteuer",
+        "Thriller"
+      ],
+      "rating": 7.9,
+      "description": "Ein ehemaliger Soldat der Army Special Forces und sein pensionierter Kampfhund kämpfen ums Überleben, nachdem sie tief in der gnadenlosen Wildnis Alaskas einen verheerenden Flugzeugabsturz erlitten haben. Das Duo muss sich durch das raue Gelände kämpfen, um in die Zivilisation zurückzukehren, während es gegen die Elemente und seine eigenen inneren Dämonen ankämpft.",
+      "kind": "Blockbuster / Trend",
+      "tmdb_id": 1263337
     },
     {
       "id": "tmdb-1423191",
@@ -252,6 +239,18 @@
       "tmdb_id": 1423191
     },
     {
+      "id": "tmdb-1400837",
+      "title": "Other Mommy",
+      "year": 2026,
+      "genres": [
+        "Horror"
+      ],
+      "rating": 6.6,
+      "description": "Ein junges Mädchen, Bela, bildet eine Beziehung mit einer unheimlichen Entität in ihrem Haus, die unheimlich aussieht wie ihre eigene Mutter.",
+      "kind": "Blockbuster / Trend",
+      "tmdb_id": 1400837
+    },
+    {
       "id": "tmdb-1058424",
       "title": "Hope",
       "year": 2026,
@@ -266,16 +265,18 @@
       "tmdb_id": 1058424
     },
     {
-      "id": "tmdb-1101412",
-      "title": "Fall 2: Deadpoint",
+      "id": "tmdb-1400940",
+      "title": "Clayface",
       "year": 2026,
       "genres": [
-        "Thriller"
+        "Horror",
+        "Thriller",
+        "Sci-Fi"
       ],
-      "rating": 7.2,
-      "description": "Während eines gefährlichen Aufstiegs am thailändischen Mount Kwan sitzen zwei Kletterer in schwindelerregender Höhe fest; dort machen die enorme Tiefe, die völlige Ausgesetztheit und die schier aussichtslosen Umstände jeden Augenblick zu einem Kampf ums Überleben.",
+      "rating": 7.4,
+      "description": "„Clayface“ schildert den erschütternden Niedergang eines Mannes vom aufstrebenden Hollywood-Star zum von Rachegelüsten getriebenen Monster. Die Geschichte erzählt vom Verlust der eigenen Identität und Menschlichkeit, von der zerstörerischen Kraft der Liebe und von der Schattenseite wissenschaftlichen Ehrgeizes.",
       "kind": "Blockbuster / Trend",
-      "tmdb_id": 1101412
+      "tmdb_id": 1400940
     }
   ]
 }
